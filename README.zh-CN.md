@@ -98,4 +98,4 @@ HMAP/
 
 ## 许可证
 
-[MIT License](./LICENSE)
+[MITNC-1.0（MIT + NO CLAUDE）](./LICENSE)
